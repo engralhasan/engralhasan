@@ -15,7 +15,7 @@
 
 ## About Me
 
-- **Full-Stack Web Application Developer** based in **Rangpur, Bangladesh**, with **3+ years of experience** building production-ready Django web applications.
+- **Full-Stack Web Application Developer** based in **Rangpur, Bangladesh**, with **4+ years of experience** building production-ready Django web applications.
 - Specialized in **Python, Django, and Django REST Framework** — designing scalable backends, custom admin dashboards, and database-driven platforms.
 - Experienced across modern web technologies including **React.js, Next.js, Node.js, PHP, HTML5, CSS3, JavaScript, and Bootstrap**, backed by **MySQL** and **SQLite**.
 - **Cybersecurity Enthusiast** focused on writing clean, maintainable code and building secure-by-design web applications.
